@@ -1,6 +1,6 @@
 ARG MISSKEY_VERSION
 FROM misskey/misskey:${MISSKEY_VERSION} as misskey
-FROM node:26.13.1-slim as base
+FROM node:26.15.1-slim as base
 
 FROM base as build
 COPY . .
