@@ -189,8 +189,8 @@ importers:
         specifier: 0.28.2
         version: 0.28.2
       js-yaml:
-        specifier: 5.6.1
-        version: 5.6.1
+        specifier: 5.7.0
+        version: 5.7.0
       read-env:
         specifier: 2.0.0
         version: 2.0.0
@@ -369,8 +369,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  js-yaml@5.6.1:
-    resolution: {integrity: sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==}
+  js-yaml@5.7.0:
+    resolution: {integrity: sha512-CA3rknHSGShsUUTKqxYOFiED5LyEVufr5trNeTW7N3Ex+blpzZ4q7z0Ltqal0mZBoJYpWr++A89Rz6JSTPTaEg==}
     hasBin: true
 
   read-env@2.0.0:
@@ -493,7 +493,7 @@ snapshots:
       '@esbuild/win32-ia32': 0.28.2
       '@esbuild/win32-x64': 0.28.2
 
-  js-yaml@5.6.1:
+  js-yaml@5.7.0:
     dependencies:
       argparse: 3.0.3
 
