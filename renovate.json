@@ -3,6 +3,7 @@
   "extends": ["config:js-app"],
   "automerge": true,
   "platformAutomerge": true,
+  "minimumReleaseAge": "1 day",
   "customManagers": [
     {
       "customType": "regex",
